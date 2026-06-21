@@ -39,7 +39,7 @@ This app uses the following third-party services:
 
 ## Children's Privacy
 
-This app is not directed at children under the age of 13. We do not knowingly collect any personal information from anyone.
+This app is not directed at children under the age of 16. We do not knowingly collect any personal information from anyone.
 
 ## Changes to This Policy
 
