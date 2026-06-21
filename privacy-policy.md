@@ -49,7 +49,7 @@ We may update this privacy policy from time to time. Any changes will be reflect
 
 If you have any questions about this privacy policy, you can reach us at:
 
-**Email:** mark100110111@gmail.com
+**Email:** lexstudiosph@gmail.com
 
 **Developer:** Lexter  
 **Studio:** Lex Studios  
